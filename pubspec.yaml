@@ -1,0 +1,21 @@
+name: brother_scanner
+description: Local two-pass ADF scanning.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  archive: ^4.8.3
+  file_picker: ^10.0.0
+  image: ^4.15.1
+  path_provider: ^2.1.5
+  pdf: ^3.14.0
+  shared_preferences: ^2.5.0
+  xml: ^7.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
